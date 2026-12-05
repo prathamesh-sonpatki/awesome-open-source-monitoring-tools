@@ -5,8 +5,13 @@
 
 ## Contents
 
+- [Website Monitoring](#website-monitoring)
 - [Prometheus](#prometheus)
 - [Service Level Objectives](#service-level-objectives)
+
+## Website Monitoring
+
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted website uptime and response-time history with TLS certificate and domain expiry checks.
 
 ## Prometheus
 
